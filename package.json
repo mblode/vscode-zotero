@@ -127,14 +127,14 @@
     }
   },
   "devDependencies": {
-    "@types/node": "26.6.3",
+    "@types/node": "26.6.12",
     "@types/vscode": "1.84.2",
-    "@vscode/test-electron": "3.1.0",
-    "@vscode/vsce": "4.0.0",
+    "@vscode/test-electron": "4.0.0",
+    "@vscode/vsce": "4.1.1",
     "esbuild": "0.28.2",
-    "oxlint": "1.86.0",
-    "prettier": "3.9.9",
-    "typescript": "7.0.2"
+    "oxlint": "1.99.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
   },
   "license": "MIT",
   "extensionKind": [
